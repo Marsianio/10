@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <rect x="110" y="65" width="380" height="230" rx="16" fill="#ffffff" fill-opacity="0.14" stroke="#bae6fd" stroke-opacity="0.4"/>
+  <rect x="145" y="102" width="310" height="34" rx="8" fill="#ffffff" fill-opacity="0.85"/>
+  <rect x="145" y="152" width="310" height="72" rx="8" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="145" y="240" width="130" height="34" rx="8" fill="#38bdf8"/>
+  <text x="455" y="264" text-anchor="end" font-family="monospace" font-size="20" font-weight="bold" fill="#bae6fd">fetch(POST)</text>
+</svg>

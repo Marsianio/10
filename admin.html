@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guestbook Admin — Aziz Karimov</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Aziz Karimov</a>
+      <nav class="nav-links" aria-label="Admin navigation">
+        <a href="index.html#guestbook">&larr; Back to Guestbook</a>
+        <button id="theme" class="theme-btn" type="button">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container admin-page">
+    <p class="eyebrow">Lesson 6 · Stretch Task</p>
+    <h1>Guestbook Moderation</h1>
+    <p class="lead">Enter your admin key from <code>api/.env</code> to review, approve, or delete messages.</p>
+
+    <form id="admin-auth-form" class="admin-auth">
+      <input id="admin-key" type="password" placeholder="Enter ADMIN_KEY" required aria-label="Admin key">
+      <button type="submit" class="submit-btn" style="margin-top:0">Load messages</button>
+    </form>
+
+    <p id="admin-status" class="gb-note" aria-live="polite"></p>
+    <div id="admin-list" class="gb-list"></div>
+  </main>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

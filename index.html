@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aziz Karimov — Web Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Aziz Karimov</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#guestbook">Guestbook</a>
+        <a href="#contact">Contact</a>
+        <a href="admin.html">Admin</a>
+        <button id="theme" class="theme-btn" type="button" aria-label="Toggle dark mode">
+          Dark mode
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <p class="eyebrow">Web Mastering · Lesson 3</p>
+      <h1>Hi, I build fast and interactive websites.</h1>
+      <p class="lead">
+        Here are my recent HTML, CSS, and JavaScript projects. Filter them by technology or send me a message below.
+      </p>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="section-head">
+        <div>
+          <h2>Projects</h2>
+          <p id="project-count" class="project-count" aria-live="polite"></p>
+        </div>
+
+        <div class="filters-bar">
+          <div class="filters" role="group" aria-label="Filter projects by tag">
+            <button class="active" data-tag="all" type="button">All</button>
+            <button data-tag="html" type="button">HTML</button>
+            <button data-tag="css" type="button">CSS</button>
+            <button data-tag="js" type="button">JS</button>
+          </div>
+          <button id="sort-az" class="sort-btn" type="button">Sort A–Z</button>
+        </div>
+      </div>
+
+      <div class="cards"></div>
+    </section>
+
+    <section id="guestbook" class="guestbook-section">
+      <div class="section-head">
+        <div>
+          <h2>Guestbook</h2>
+          <p id="guestbook-count" class="project-count" aria-live="polite">Loading messages…</p>
+        </div>
+        <a href="admin.html" class="admin-link">Moderate messages &rarr;</a>
+      </div>
+
+      <div class="gb-layout">
+        <div id="guestbook-list" class="gb-list" aria-live="polite"></div>
+
+        <form id="guestbook-form" class="gb-form">
+          <h3>Leave a note</h3>
+          <p class="gb-hint">Messages are saved in SQLite and appear after approval.</p>
+
+          <label for="gb-author">Your name</label>
+          <input id="gb-author" name="author" type="text" maxlength="50" placeholder="e.g. Dilnoza" required>
+
+          <label for="gb-message">Message</label>
+          <textarea id="gb-message" name="message" rows="4" maxlength="300" placeholder="Write 3–300 characters..." required></textarea>
+
+          <button type="submit" class="submit-btn">Post message</button>
+          <p id="gb-note" class="gb-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Contact me</h2>
+      <p class="contact-intro">
+        Have a question or want to work together? Send a message straight to my inbox.
+      </p>
+
+      <form id="contact-form" method="POST" action="https://formspree.io/f/xbgonknj">
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Write at least 10 characters..." required></textarea>
+        <p id="char-count" class="char-count">0 / 500</p>
+
+        <button type="submit" class="submit-btn">Send</button>
+        <p id="form-note" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Aziz Karimov · Built with HTML, CSS &amp; Modern JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script type="module" src="guestbook.js"></script>
+</body>
+</html>
